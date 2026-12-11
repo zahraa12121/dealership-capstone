@@ -32,9 +32,9 @@ const PostReview = () => {
       return;
     }
 
-    let model_split = model.split(" ");
+    let model_split = model.trim().split(" ");
     let make_chosen = model_split[0];
-    let model_chosen = model_split[1];
+    let model_chosen = model_split.slice(1).join(" ");
 
     let jsoninput = JSON.stringify({
       "name": name,
