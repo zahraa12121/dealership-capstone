@@ -1,0 +1,9 @@
+$ curl /analyze/Fantastic%20services
+HTTP/1.1 200 OK
+Server: Werkzeug/3.1.9 Python/3.14.2
+Date: Fri, 11 Dec 2026 14:42:46 GMT
+Content-Type: application/json
+Content-Length: 88
+Connection: close
+
+{"scores":{"compound":0.5574,"neg":0.0,"neu":0.217,"pos":0.783},"sentiment":"positive"}

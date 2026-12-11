@@ -1,31 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us - Dealership</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Car Dealership</title>
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/About.html">About</a>
-            <a href="/Contact.html">Contact</a>
-        </nav>
-    </header>
-
-    <main>
-        <h1>Contact Us</h1>
-        <p>We would love to hear from you!</p>
-
-        <section>
-            <h2>Get in Touch</h2>
-            <p>If you have questions about our dealerships, vehicles, or services,
-            please contact our team.</p>
-            <p>Email: support@dealership.com</p>
-            <p>We are here to help you find the right vehicle.</p>
-        </section>
-    </main>
+  <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
+    <div class="container-fluid">
+      <h2 style="padding-right: 5%;">Dealerships</h2>
+      <div class="collapse navbar-collapse" id="navbarText">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" style="font-size: larger;" href="/">Home</a></li>
+          <li class="nav-item"><a class="nav-link" style="font-size: larger;" href="/about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" style="font-size: larger;" aria-current="page" href="/contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="card" style="width: 80%; margin: auto; margin-top: 5%; padding: 24px;">
+    <div style="text-align: center; margin-bottom: 24px;">
+      <h1>Contact Us</h1>
+      <p>Reach out to our dealership team for vehicle inquiries, support, or feedback.</p>
+      <img src="/static/contactus.png" alt="Contact Us" style="max-width: 260px; width: 100%; height: auto; margin: 12px auto; display: block;">
+    </div>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-around; gap: 20px;">
+      <div>
+        <h4>Email</h4>
+        <p>support@dealership.com</p>
+        <h4>Phone</h4>
+        <p>+1 (555) 234-5678</p>
+      </div>
+      <div>
+        <h4>Address</h4>
+        <p>742 Auto Plaza Drive, Suite 200, Chicago, IL 60601</p>
+        <h4>Hours</h4>
+        <p>Mon - Fri: 8:00 AM - 7:00 PM | Sat: 9:00 AM - 5:00 PM</p>
+      </div>
+    </div>
+  </div>
 </body>
 </html>

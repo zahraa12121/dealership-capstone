@@ -1,0 +1,7 @@
+Workflow: Car Dealership CI (.github/workflows/ci.yml)
+1. Checkout repository (actions/checkout@v4) -> success
+2. Setup Node.js 20 (actions/setup-node@v4) -> success
+3. Install frontend dependencies (npm ci) -> success
+4. Build React app (npm run build) -> success
+5. Setup Python 3.12 (actions/setup-python@v5) -> success
+6. Check Python syntax (python -m compileall) -> success

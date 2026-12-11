@@ -1,0 +1,14 @@
+$ curl -X POST /djangoapp/login
+HTTP/1.1 200 OK
+Date: Fri, 11 Dec 2026 14:42:45 GMT
+Server: WSGIServer/0.2 CPython/3.14.2
+Content-Type: application/json
+X-Frame-Options: DENY
+Content-Length: 83
+Vary: Cookie
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+Set-Cookie: sessionid=cb4o5a3f7x4evwyd1g0jx7u9g45z4gy0; expires=Fri, 25 Dec 2026 14:42:45 GMT; HttpOnly; Max-Age=1209600; Path=/; SameSite=Lax
+
+{"userName": "ibmtest", "status": "Authenticated", "firstName": "", "lastName": ""}

@@ -1,5 +1,8 @@
 # Car Dealership Capstone
 
+Repository: `dealership-capstone`
+Project Name: **Car Dealership Capstone**
+
 Full-stack car dealership application developed for the IBM Full Stack Software Developer Capstone.
 
 ## Technologies
@@ -19,10 +22,10 @@ Full-stack car dealership application developed for the IBM Full Stack Software 
 - Django administration interface
 
 ## Project Structure
-- server/frontend: React frontend
-- server/djangoapp: Django backend
-- server/database: Node.js API and MongoDB
-- server/djangoapp/microservices: Sentiment analysis
+- `server/frontend`: React frontend and static pages
+- `server/djangoapp`: Django backend
+- `server/database`: Node.js API and MongoDB
+- `server/djangoapp/microservices`: Sentiment analysis
 
 ## Local Services
 - React: http://localhost:3000
