@@ -21,7 +21,7 @@ jobs:
         run: npm ci
       - name: Build React app
         working-directory: server/frontend
-        run: CI=false npm run build
+        run: CI=false CI=false npm run build
 
   python-check:
     runs-on: ubuntu-latest
